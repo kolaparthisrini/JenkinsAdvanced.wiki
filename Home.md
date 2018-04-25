@@ -1,0 +1,1 @@
+Jenkins Repo URL : https://updates.jenkins-ci.org/download/plugins/
